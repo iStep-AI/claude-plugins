@@ -1,0 +1,15 @@
+{
+  "name": "istep",
+  "description": "Free Claude plugins from iStep (innovative Solutions To Everyday Problems): turn ideas into plans and get products to launch.",
+  "owner": {
+    "name": "iStep",
+    "url": "https://istep.dev"
+  },
+  "plugins": [
+    {
+      "name": "istep-idea-lab",
+      "source": "./plugins/istep-idea-lab",
+      "description": "Turn an idea into an honest product brief, get a last-mile launch checklist, and run a small-business AI readiness check."
+    }
+  ]
+}

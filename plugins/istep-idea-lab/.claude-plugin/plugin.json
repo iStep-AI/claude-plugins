@@ -1,0 +1,14 @@
+{
+  "name": "istep-idea-lab",
+  "displayName": "iStep Idea Lab",
+  "version": "0.1.0",
+  "description": "Turn an app, tool or business idea into an honest product brief, get a prioritized last-mile launch checklist, and run a small-business AI readiness check. Free, by iStep.",
+  "author": {
+    "name": "iStep",
+    "url": "https://istep.dev"
+  },
+  "homepage": "https://istep.dev",
+  "repository": "https://github.com/iStep-AI/claude-plugins",
+  "license": "MIT",
+  "keywords": ["product", "mvp", "startup", "launch", "small-business", "ai-readiness", "planning"]
+}
