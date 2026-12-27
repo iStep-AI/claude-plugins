@@ -8,37 +8,37 @@ This repo is a Claude Code plugin marketplace with seven plugins. Every skill al
 
 Five skills built from what we learned running our own crew of agents every night. Each one came out of a real failure.
 
-### Spend Watchdog (`istep-spend-watchdog`)
+### Spend Watchdog (`spend-watchdog`)
 Reads your Claude Code, Codex or generic agent logs and shows where the money went: tokens and estimated cost by model and day, plus loops, retried errors, cache misses, big models doing small jobs and runaway sessions, each with what to change. It never prints your prompts or file contents.
 
-![Spend Watchdog report](plugins/istep-spend-watchdog/docs/demo.png)
+![Spend Watchdog report](https://raw.githubusercontent.com/iStep-AI/spend-watchdog/main/assets/demo.png)
 
-### Secret Guard (`istep-secret-guard`)
+### Secret Guard (`secret-guard`)
 Agents copy API keys and passwords into memory files and logs. Secret Guard finds them, moves each one into your OS secret store (macOS Keychain, Linux libsecret or 1Password) and leaves a pointer. Dry run by default, and safe to run twice.
 
-![Secret Guard before and after](plugins/istep-secret-guard/docs/demo.png)
+![Secret Guard before and after](https://raw.githubusercontent.com/iStep-AI/secret-guard/main/assets/demo.png)
 
-### Prove It (`istep-prove-it`)
+### Prove It (`prove-it`)
 Your agent can't say "done" until it shows proof: the real test results, the live page on iPhone, iPad, Android and desktop, console and link checks, and a PROOF.md that marks every claim VERIFIED, NOT VERIFIED or FAILED.
 
-![Prove It device contact sheet](plugins/istep-prove-it/docs/demo.png)
+![Prove It device contact sheet](https://raw.githubusercontent.com/iStep-AI/prove-it/main/assets/demo.png)
 
-### Logo to PCB (`istep-pcb-art`)
+### Logo to PCB (`pcb-art`)
 Turn any logo into a real, orderable circuit-board artwork: gold ENIG art, colored solder mask, silkscreen and decorative traces. You get fab-ready Gerbers, previews rendered from those files, a built-in design-rule check and the exact JLCPCB/PCBWay order settings. It's art, not a working circuit.
 
-![Logo to PCB boards](plugins/istep-pcb-art/docs/demo.png)
+![Logo to PCB boards](https://raw.githubusercontent.com/iStep-AI/pcb-art/main/assets/demo.png)
 
-### Crew Manager (`istep-crew-manager`)
+### Crew Manager (`crew-manager`)
 Run several AI agents like a small company: a file-based task ledger, a sweep that tells the lead exactly what to act on (unanswered questions, loops, duplicates, unproven "done" claims, over-budget agents), a linter for worker briefs, and the ten management rules behind them.
 
-![Crew Manager sweep](plugins/istep-crew-manager/docs/demo.png)
+![Crew Manager sweep](https://raw.githubusercontent.com/iStep-AI/crew-manager/main/assets/demo.png)
 
 ```
-/plugin install istep-spend-watchdog@istep
-/plugin install istep-secret-guard@istep
-/plugin install istep-prove-it@istep
-/plugin install istep-pcb-art@istep
-/plugin install istep-crew-manager@istep
+/plugin install spend-watchdog@istep
+/plugin install secret-guard@istep
+/plugin install prove-it@istep
+/plugin install pcb-art@istep
+/plugin install crew-manager@istep
 ```
 
 OpenClaw: `clawhub install <skill>` (spend-watchdog, secret-guard, prove-it, logo-to-pcb, crew-manager). Each plugin's README covers setup and requirements.

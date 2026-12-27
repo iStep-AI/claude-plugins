@@ -12,28 +12,43 @@
       "description": "Turn an idea into an honest product brief, get a last-mile launch checklist, and run a small-business AI readiness check."
     },
     {
-      "name": "istep-spend-watchdog",
-      "source": "./plugins/istep-spend-watchdog",
+      "name": "spend-watchdog",
+      "source": {
+        "source": "github",
+        "repo": "iStep-AI/spend-watchdog"
+      },
       "description": "Find where your AI agent wastes money. Reads Claude Code, Codex or generic session logs and reports tokens and estimated cost by model and day, plus loops, retried errors, cache misses, big-model-for-small-job turns and runaway sessions, each with what to change."
     },
     {
-      "name": "istep-secret-guard",
-      "source": "./plugins/istep-secret-guard",
+      "name": "secret-guard",
+      "source": {
+        "source": "github",
+        "repo": "iStep-AI/secret-guard"
+      },
       "description": "Keeps API keys, tokens and passwords out of your AI agent's memory files, notes and logs. Finds them, moves each into your OS secret store (Keychain, libsecret, 1Password) and leaves a pointer."
     },
     {
-      "name": "istep-prove-it",
-      "source": "./plugins/istep-prove-it",
+      "name": "prove-it",
+      "source": {
+        "source": "github",
+        "repo": "iStep-AI/prove-it"
+      },
       "description": "Stop your coding agent from saying \"done\" until it shows proof: real test results, the live page on iPhone, iPad, Android and desktop with screenshots, console and link checks, and a PROOF.md that marks every claim VERIFIED, NOT VERIFIED or FAILED."
     },
     {
-      "name": "istep-pcb-art",
-      "source": "./plugins/istep-pcb-art",
+      "name": "pcb-art",
+      "source": {
+        "source": "github",
+        "repo": "iStep-AI/pcb-art"
+      },
       "description": "Turn any logo or image into a real, orderable circuit-board artwork: gold ENIG art, colored solder mask, silkscreen, decorative traces. Fab-ready Gerbers, front/back previews rendered from the files, exact JLCPCB/PCBWay order settings and a built-in design-rule check. Art, not a working circuit."
     },
     {
-      "name": "istep-crew-manager",
-      "source": "./plugins/istep-crew-manager",
+      "name": "crew-manager",
+      "source": {
+        "source": "github",
+        "repo": "iStep-AI/crew-manager"
+      },
       "description": "Run several AI agents like a small company: a task ledger plus the management rules that stop loops, duplicate work, unproven \"done\" claims and review pile-ups, and a linter for worker briefs."
     }
   ]
