@@ -1,6 +1,6 @@
 ---
 name: launch-checklist
-description: Produce a prioritized last-mile launch checklist for a product, app, SaaS or online service that is built or nearly built (legal and privacy basics, payments, onboarding, support, analytics, first customers, pricing test), each item with why it matters and a done-check. Use when someone says they are about to launch, going live, "what am I missing before launch", "ready to ship", or wants a go-live or pre-launch checklist.
+description: "Produce a prioritized last-mile launch checklist for a product, app, SaaS or online service that is built or nearly built (legal and privacy basics, payments, onboarding, support, analytics, first customers, pricing test), each item with why it matters and a done-check. Use when someone says they are about to launch, going live, \"what am I missing before launch\", \"ready to ship\", or wants a go-live or pre-launch checklist."
 ---
 
 # Launch checklist

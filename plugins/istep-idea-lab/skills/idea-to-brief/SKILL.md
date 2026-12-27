@@ -1,6 +1,6 @@
 ---
 name: idea-to-brief
-description: Turn an app, tool, product or business idea into an honest one-page product brief (problem, concept, MVP scope, tech stack, risks with cheap tests, effort and cost estimates, launch plan, KPIs). Use when someone describes an idea and wants to know what to build first, whether it's worth building, how to scope an MVP, or asks to "write a brief/PRD/plan" for an idea, even a vague one-liner.
+description: "Turn an app, tool, product or business idea into an honest one-page product brief (problem, concept, MVP scope, tech stack, risks with cheap tests, effort and cost estimates, launch plan, KPIs). Use when someone describes an idea and wants to know what to build first, whether it's worth building, how to scope an MVP, or asks to \"write a brief/PRD/plan\" for an idea, even a vague one-liner."
 ---
 
 # Idea to brief
