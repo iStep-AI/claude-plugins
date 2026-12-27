@@ -12,11 +12,6 @@
       "description": "Turn an idea into an honest product brief, get a last-mile launch checklist, and run a small-business AI readiness check."
     },
     {
-      "name": "istep-tax-planner",
-      "source": "./plugins/istep-tax-planner",
-      "description": "Turn last year's tax return into an interactive 2026 refund estimator with sliders (401(k), HSA, IRA, business spending, Roth conversion) and see what it takes to drop a tax bracket."
-    },
-    {
       "name": "istep-spend-watchdog",
       "source": "./plugins/istep-spend-watchdog",
       "description": "Find where your AI agent wastes money. Reads Claude Code, Codex or generic session logs and reports tokens and estimated cost by model and day, plus loops, retried errors, cache misses, big-model-for-small-job turns and runaway sessions, each with what to change."

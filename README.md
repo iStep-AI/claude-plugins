@@ -57,17 +57,14 @@ Three skills that take you from "I have an idea" to "people are paying for it". 
 
 Claude picks the right skill from what you type. You can also call one directly, e.g. `/istep-idea-lab:idea-to-brief`.
 
-### iStep Tax Planner (`istep-tax-planner`)
+### iStep Tax Planner
 
-Give Claude last year's tax return and answer a few questions about this year. You get a one-page interactive calculator for your 2026 federal + state refund, with sliders for 401(k), HSA, IRA, business spending, Roth conversion, selling investments, charity and pay changes, plus what it would take to drop a tax bracket (and what that would really cost you). It re-creates last year's return first and shows how closely it matches, so you know the math is right.
+See your 2026 tax refund before you file, and play with the levers that change it. It has its own repo, live demo and install steps: **[iStep-AI/tax-planner](https://github.com/iStep-AI/tax-planner)**.
 
 ```
-/plugin install istep-tax-planner@istep
+/plugin marketplace add iStep-AI/tax-planner
+/plugin install istep-tax-planner@istep-tax
 ```
-
-Try: "Here's my 2025 return. How much will I get back for 2026?"
-
-An estimate to plan with, not tax advice. The calculator page makes no network calls.
 
 ## Install
 
@@ -76,7 +73,6 @@ In Claude Code:
 ```
 /plugin marketplace add iStep-AI/claude-plugins
 /plugin install istep-idea-lab@istep
-/plugin install istep-tax-planner@istep
 ```
 
 Or from a terminal:
@@ -84,7 +80,6 @@ Or from a terminal:
 ```bash
 claude plugin marketplace add iStep-AI/claude-plugins
 claude plugin install istep-idea-lab@istep
-claude plugin install istep-tax-planner@istep
 ```
 
 ## Try it

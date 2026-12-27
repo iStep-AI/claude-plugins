@@ -1,0 +1,7 @@
+# Fake test keys used by Secret Guard tests (not real secrets)
+8c40eaf5affe9881601c981c34a2181f33659120:plugins/istep-secret-guard/tests/test_redact.py:generic-api-key:111
+8c40eaf5affe9881601c981c34a2181f33659120:plugins/istep-secret-guard/tests/test_detectors.py:generic-api-key:92
+8c40eaf5affe9881601c981c34a2181f33659120:plugins/istep-secret-guard/tests/test_detectors.py:generic-api-key:93
+8c40eaf5affe9881601c981c34a2181f33659120:plugins/istep-secret-guard/tests/test_detectors.py:generic-api-key:107
+8c40eaf5affe9881601c981c34a2181f33659120:plugins/istep-secret-guard/tests/test_detectors.py:generic-api-key:108
+8c40eaf5affe9881601c981c34a2181f33659120:plugins/istep-secret-guard/tests/test_detectors.py:generic-api-key:133

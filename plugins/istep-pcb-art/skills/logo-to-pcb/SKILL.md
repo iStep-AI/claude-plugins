@@ -28,7 +28,7 @@ Rules:
 python3 scripts/logo_to_pcb.py --help
 ```
 
-If it exits with code 3 it prints the missing packages and the `pip install` line. Tell the user what is missing and ask before installing. The simplest way: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`, then run the script with `.venv/bin/python`. SVG input also needs `cairosvg` (and the Cairo library); if it is missing, ask for a PNG instead (or try `rsvg-convert` / `magick` which the script uses automatically when present).
+If it exits with code 3 it prints the missing packages and the `pip install` line. Tell the user what is missing and ask before installing. The simplest way: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt` (Python 3.10 to 3.13; if `python3` is 3.14 or newer and scikit-image fails to build, use `uv venv -p 3.12 .venv` instead), then run the script with `.venv/bin/python`. SVG input also needs `cairosvg` (and the Cairo library); if it is missing, ask for a PNG instead (or try `rsvg-convert` / `magick` which the script uses automatically when present).
 
 ## Step 3: Run it
 

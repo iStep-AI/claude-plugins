@@ -39,6 +39,8 @@ pip install -r skills/logo-to-pcb/requirements.txt
 # optional, for SVG logos: pip install cairosvg   (macOS also: brew install cairo)
 ```
 
+Use Python 3.10 to 3.13: scikit-image has no ready-made install for 3.14+ yet (on a newer Mac: `uv venv -p 3.12 .venv`).
+
 If a package is missing the script says which one and prints the `pip install` line.
 
 ## Try it
