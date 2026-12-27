@@ -3,50 +3,71 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Tax Refund Estimator</title>
-<style>
-:root{--bg:#0b1220;--card:#131c2e;--card2:#1a2540;--ink:#e8eefc;--mut:#93a3c4;--line:#26334f;--acc:#5eead4;--good:#4ade80;--bad:#f87171;--warn:#fbbf24}
-*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
-.wrap{max-width:1100px;margin:0 auto;padding:16px max(14px,env(safe-area-inset-left)) 60px}
-h1{font-size:22px;margin:4px 0 2px}h2{font-size:16px;margin:0 0 10px;color:var(--acc);letter-spacing:.02em}
-.sub{color:var(--mut);font-size:13px;margin-bottom:14px}
+<style>:root{--night:#07080B;--surface:#12151C;--surface2:#181C25;--line:#232836;--ink:#F2F4F8;--mut:#9AA3B5;--green:#C6FF3D;--cyan:#3DE0FF;--warn:#F08C00;--owe:#FF8A80;
+--sans:Inter,"Inter Variable",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--night);color:var(--ink);font:16px/1.6 var(--sans);-webkit-text-size-adjust:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(14px,env(safe-area-inset-left)) 60px}
+.band{display:flex;justify-content:space-between;align-items:center;padding:18px 0 0}
+.band svg{height:30px;width:auto;display:block}
+.eyebrow,.lab,.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.16em;font-size:11px;color:var(--mut)}
+h1{font-size:clamp(30px,5.2vw,46px);font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:26px 0 6px}
+.rule{width:56px;height:3px;background:var(--green);border-radius:2px;margin:14px 0 10px}
+h2{font-size:13px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.16em;color:var(--mut);font-weight:500;margin:0 0 12px}
+.sub{color:var(--mut);font-size:14px;margin-bottom:18px}
 .grid{display:grid;gap:14px;grid-template-columns:1fr}@media(min-width:820px){.grid.two{grid-template-columns:1.05fr .95fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
-.hero{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;text-align:center}
-.hero .big{font-size:34px;font-weight:750;letter-spacing:-.02em}.hero .lab{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}.hero .mid{font-size:22px;font-weight:650}
-@media(max-width:520px){.hero{grid-template-columns:1fr 1fr}.hero .tot{grid-column:1/-1}.hero .big{font-size:40px}}
-.pos{color:var(--good)}.neg{color:var(--bad)}
-.ctl{margin:14px 0 4px}.ctl .row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.ctl label{font-weight:600;font-size:16px}.ctl .hint{color:var(--mut);font-size:12.5px;margin-top:2px}
-.num{width:124px;min-height:44px;background:var(--card2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:7px 9px;font-size:16px;text-align:right}
-input[type=range]{width:100%;margin:8px 0 2px;height:44px;accent-color:var(--acc)}
-.ladder{position:relative;height:46px;border-radius:10px;overflow:hidden;display:flex;margin:12px 0 6px}
-.ladder div{height:100%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;white-space:nowrap}
-.marker{position:absolute;top:-4px;bottom:-4px;width:3px;background:#fff;box-shadow:0 0 0 2px #000a;border-radius:2px}
-.marker.ghost{background:var(--acc)}
-.scale{display:flex;justify-content:space-between;color:var(--mut);font-size:11px}
-.callout{background:var(--card2);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}.callout b{color:#fff}
-.btn{display:inline-block;margin-top:10px;background:var(--acc);color:#04201b;border:0;border-radius:10px;padding:10px 16px;font-weight:700;font-size:15px;min-height:44px;cursor:pointer}
-.btn.alt{background:transparent;color:var(--acc);border:1px solid var(--acc)}
-table{width:100%;border-collapse:collapse;font-size:14px}td{padding:6px 2px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-variant-numeric:tabular-nums}
-tr.t td{font-weight:700;border-bottom:2px solid var(--line)}
-details{margin-top:4px}summary{cursor:pointer;font-weight:650;color:var(--acc);padding:10px 0;min-height:44px}
-.fields{display:grid;grid-template-columns:1fr;gap:8px 18px;margin-top:8px}@media(min-width:620px){.fields{grid-template-columns:1fr 1fr}}
-.f{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;border-bottom:1px dashed var(--line);padding:4px 0}.f span{color:var(--mut)}
-.note{color:var(--mut);font-size:13px}.note li{margin:5px 0}
-.pill{display:inline-block;font-size:11px;padding:2px 8px;border-radius:99px;background:#0e3b35;color:var(--acc);margin-left:6px;vertical-align:middle}
-.warn{background:#3b2a07;color:var(--warn)}
-.toggle{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mut);margin-top:10px;min-height:44px}
-.toggle input{width:44px;height:44px;flex:0 0 44px;margin:0;accent-color:var(--acc)}
-a{color:var(--acc)}.foot a{display:inline-block;padding:12px 6px;min-height:44px;min-width:56px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.hero{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:12px;align-items:end}
+.hero .big{font-size:clamp(38px,6vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--green);font-variant-numeric:tabular-nums}
+.hero .mid{font-size:26px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.hero .lab{margin-bottom:6px}
+@media(max-width:520px){.hero{grid-template-columns:1fr 1fr}.hero .tot{grid-column:1/-1;order:-1}}
+.neg{color:var(--owe)!important}
+.ctl{margin:16px 0 4px}.ctl .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ctl label{font-weight:600;font-size:16px}.ctl .hint{color:var(--mut);font-size:13px;margin-top:2px;line-height:1.5}
+.num{width:128px;min-height:44px;background:var(--night);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:7px 10px;font:600 16px var(--sans);text-align:right;font-variant-numeric:tabular-nums}
+.num:focus{outline:2px solid var(--green);outline-offset:1px;border-color:transparent}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:6px 0 0}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:var(--line)}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:var(--line)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--ink);border:4px solid var(--night);box-shadow:0 0 0 2px var(--green);margin-top:-10px}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--ink);border:4px solid var(--night);box-shadow:0 0 0 2px var(--green)}
+.ladder{position:relative;height:46px;border-radius:10px;overflow:hidden;display:flex;margin:6px 0 6px;gap:2px}
+.ladder div{height:100%;display:flex;align-items:center;justify-content:center;font:600 12px var(--mono);color:var(--mut);white-space:nowrap;background:var(--surface2);transition:background .25s,color .25s}
+.ladder div.on{background:var(--green);color:var(--night)}
+.marker{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--ink);box-shadow:0 0 0 2px var(--night);border-radius:2px;transition:left .35s cubic-bezier(.2,.8,.2,1)}
+.marker.ghost{background:var(--cyan)}
+.scale{display:flex;justify-content:space-between;color:var(--mut);font:11px var(--mono)}
+.callout{background:var(--surface2);border-radius:12px;padding:13px 15px;margin-top:12px;font-size:15px;line-height:1.55}.callout b{color:var(--ink)}
+.callout.warn{border-left:3px solid var(--warn)}
+.btn{display:inline-flex;align-items:center;margin-top:12px;background:var(--green);color:var(--night);border:0;border-radius:10px;padding:10px 18px;font:700 15px var(--sans);min-height:44px;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;font-size:14px}td{padding:7px 2px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+tr.t td{font-weight:700;color:var(--ink)}tr:not(.t) td:first-child{color:var(--mut)}
+details{margin-top:2px;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px;list-style-position:inside}
+.fields{display:grid;grid-template-columns:1fr;gap:6px 20px;margin:4px 0 12px}@media(min-width:620px){.fields{grid-template-columns:1fr 1fr}}
+.f{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;padding:3px 0}.f span{color:var(--mut)}
+.note{color:var(--mut);font-size:14px}.note li{margin:6px 0}.note li::marker{color:var(--green)}
+.pill{display:inline-block;font:500 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mut);margin-left:8px;vertical-align:middle}
+.toggle{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--mut);margin-top:14px;min-height:44px}
+.toggle input{width:44px;height:44px;flex:0 0 44px;margin:0;accent-color:var(--green)}
+a{color:var(--green)}
+.foot{text-align:center;margin-top:34px;padding-top:18px;border-top:1px solid var(--line)}
+.foot .tag{font-family:var(--sans);text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);margin:8px 0 4px}
+.foot a{display:inline-block;padding:12px 6px;min-height:44px;min-width:56px;color:var(--green);text-decoration:none}
+.foot svg{height:22px;width:auto}
+@media (prefers-reduced-motion:no-preference){.rise{opacity:0;transform:translateY(10px);animation:rise .5s cubic-bezier(.2,.8,.2,1) forwards}
+.d1{animation-delay:.05s}.d2{animation-delay:.12s}.d3{animation-delay:.19s}.d4{animation-delay:.26s}.d5{animation-delay:.33s}
+@keyframes rise{to{opacity:1;transform:none}}}
 </style></head><body><div class="wrap">
-<h1 id="title">Tax Refund Estimator</h1>
-<div class="sub" id="subtitle"></div>
-<div class="card"><div class="hero">
+<div class="band"><a href="https://istep.dev" target="_blank" rel="noopener" aria-label="iStep" style="min-height:44px;display:flex;align-items:center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 40" role="img" aria-label="iStep"><g fill="#C6FF3D"><rect x="2" y="27" width="6" height="9" rx="1" opacity=".4"/><rect x="10" y="21" width="6" height="15" rx="1" opacity=".6"/><rect x="18" y="15" width="6" height="21" rx="1" opacity=".8"/><rect x="26" y="9" width="6" height="27" rx="1"/></g><text x="40" y="35" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="31" letter-spacing="-1.2" fill="#F2F4F8">iStep</text></svg></a><span class="eyebrow">Tax Planner</span></div>
+<h1 id="title" class="rise">Tax Refund Estimator</h1><div class="rule"></div>
+<div class="sub rise d1" id="subtitle"></div>
+<div class="card rise d2"><div class="hero">
   <div><div class="lab">Federal refund</div><div class="mid" id="hFed"></div></div>
   <div><div class="lab" id="hStateLab">State refund</div><div class="mid" id="hState"></div></div>
   <div class="tot"><div class="lab">Total back (est.)</div><div class="big" id="hTot"></div><div class="sub" id="hVs" style="margin:2px 0 0"></div></div>
 </div></div>
-<div class="grid two" style="margin-top:14px">
+<div class="grid two rise d3" style="margin-top:14px">
   <div class="card"><h2>Levers</h2><div id="levers"></div>
     <label class="toggle"><input type="checkbox" id="follow" checked> Paycheck withholding moves with pay and 401(k) changes (turn off for money already withheld)</label>
   </div>
@@ -56,13 +77,12 @@ a{color:var(--acc)}.foot a{display:inline-block;padding:12px 6px;min-height:44px
     <div class="card" style="margin-top:14px"><h2>How it adds up</h2><table id="brk"></table></div>
   </div>
 </div>
-<div class="card" style="margin-top:14px"><h2>Assumptions <span class="pill">tap to edit</span></h2>
+<div class="card rise d4" style="margin-top:14px"><h2>Assumptions <span class="pill">Tap to edit</span></h2>
   <div class="note" id="assumeNote"></div><div id="assume"></div>
   <button class="btn alt" id="reset">Reset everything</button></div>
 <div class="card" style="margin-top:14px"><h2 id="reconTitle">Checked against last year's return</h2><div id="recon" class="note"></div></div>
 <div class="card" style="margin-top:14px"><h2>Read this before acting</h2><ul class="note" id="notes"></ul></div>
-<div class="sub foot" style="text-align:center;margin-top:14px">An estimate to plan with, not tax advice. Your numbers never leave this page.<br>
-Made with the free <a href="https://istep.dev" target="_blank" rel="noopener">iStep</a> Tax Refund Estimator skill for Claude · <span id="stamp"></span></div>
+<div class="foot mono"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 40" role="img" style="height:22px" aria-label="iStep"><g fill="#C6FF3D"><rect x="2" y="27" width="6" height="9" rx="1" opacity=".4"/><rect x="10" y="21" width="6" height="15" rx="1" opacity=".6"/><rect x="18" y="15" width="6" height="21" rx="1" opacity=".8"/><rect x="26" y="9" width="6" height="27" rx="1"/></g><text x="40" y="35" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="31" letter-spacing="-1.2" fill="#F2F4F8">iStep</text></svg><div class="tag">Innovative solutions to everyday problems.</div>An estimate to plan with, not tax advice · Your numbers never leave this page<br>Made with the free iStep Tax Planner skill for Claude · <a href="https://istep.dev" target="_blank" rel="noopener">istep.dev</a> · <span id="stamp"></span></div>
 </div>
 <script>/*__ENGINE__*/</script>
 <script>window.TAX_DATA = /*__DATA__*/;</script>
@@ -136,20 +156,28 @@ Made with the free <a href="https://istep.dev" target="_blank" rel="noopener">iS
   document.getElementById('follow').addEventListener('change', render);
   document.getElementById('reset').onclick = () => { P = clone(base); Object.assign(LV, LV0); render(); };
   const C = (extra) => E.compute(P, Y, Object.assign({}, LV, { withholdFollowsPay: document.getElementById('follow').checked }, extra || {}));
-  const COL = ['#164e63', '#0e7490', '#a16207', '#b45309', '#b91c1c', '#991b1b', '#7f1d1d'];
+  
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function morph(el, to) {
+    const from = el._v == null ? to : el._v; el._v = to; cancelAnimationFrame(el._raf);
+    if (reduce || from === to) { el.textContent = sgn(to); return; }
+    const t0 = performance.now(), dur = 380;
+    const step = (t) => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = sgn(from + (to - from) * e); if (k < 1) el._raf = requestAnimationFrame(step); };
+    el._raf = requestAnimationFrame(step);
+  }
   function render() {
     document.querySelectorAll('input[type=range]').forEach((r) => { r.value = LV[r.id.slice(3)]; });
     document.querySelectorAll('input.num[data-lv]').forEach((n) => { if (document.activeElement !== n) n.value = Math.round(LV[n.dataset.lv]).toLocaleString('en-US'); });
     document.querySelectorAll('input.num[data-path]').forEach((n) => { if (document.activeElement !== n) n.value = Math.round(getP(n.dataset.path) || 0).toLocaleString('en-US'); });
     const r = C();
-    const put = (id, v) => { const e = document.getElementById(id); e.textContent = sgn(v); e.classList.toggle('pos', v >= 0); e.classList.toggle('neg', v < 0); };
+    const put = (id, v) => { const e = document.getElementById(id); morph(e, v); e.classList.toggle('neg', v < 0); };
     put('hFed', r.fedRefund); put('hState', r.state.refund); put('hTot', r.totalRefund);
     document.getElementById('hStateLab').textContent = (r.state.code || 'State') + ' refund';
     const pr = D.prior && D.prior.filed;
     document.getElementById('hVs').textContent = pr && pr.totalRefund != null ? PY + ': ' + sgn(pr.totalRefund) + ' · change ' + (r.totalRefund - pr.totalRefund >= 0 ? '+' : '') + fmt(r.totalRefund - pr.totalRefund) : '';
     const br = E.LAW[Y].brackets[status === 'qss' ? 'mfj' : status];
     const top = Math.max(br[2][0] * 1.25, r.ordinaryTI * 1.1);
-    let lad = '', lo = 0; br.forEach((b, i) => { if (lo >= top) return; const w = (Math.min(b[0], top) - lo) / top * 100; lad += '<div style="width:' + w + '%;background:' + COL[i] + '">' + (w > 7 ? Math.round(b[1] * 100) + '%' : '') + '</div>'; lo = b[0]; });
+    let lad = '', lo = 0; br.forEach((b, i) => { if (lo >= top) return; const w = (Math.min(b[0], top) - lo) / top * 100; lad += '<div class="' + (i === r.bracket.i ? 'on' : '') + '" style="width:' + w + '%">' + (w > 7 ? Math.round(b[1] * 100) + '%' : '') + '</div>'; lo = b[0]; });
     const key = hasBiz && defs.some((d) => d.k === 'bizExtra') ? 'bizExtra' : (defs.some((d) => d.k === 'extra401k') ? 'extra401k' : null);
     const dp = key ? E.dropPoint(P, Y, Object.assign({}, LV, { withholdFollowsPay: document.getElementById('follow').checked }), key, 600000) : null;
     let ghost = '';
