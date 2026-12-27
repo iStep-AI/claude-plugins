@@ -1,6 +1,6 @@
 ---
 name: ai-readiness
-description: Run a quick AI readiness check for a small business or team: about 8 questions, then a scorecard (Assess, Strategize, Build, Deploy, Govern, Optimize), the single best first process to automate, risks and governance rules, and a 30-day plan. Use when a business owner asks "how should my business use AI", "where do I start with AI", "are we ready for AI", "what should I automate first", or wants an AI assessment or AI roadmap.
+description: "Run a quick AI readiness check for a small business or team: about 8 questions, then a scorecard (Assess, Strategize, Build, Deploy, Govern, Optimize), the single best first process to automate, risks and governance rules, and a 30-day plan. Use when a business owner asks \"how should my business use AI\", \"where do I start with AI\", \"are we ready for AI\", \"what should I automate first\", or wants an AI assessment or AI roadmap."
 ---
 
 # AI readiness check
