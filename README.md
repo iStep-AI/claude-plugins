@@ -2,7 +2,7 @@
 
 **innovative Solutions To Everyday Problems.** Free plugins for Claude Code from [iStep](https://istep.dev), the Charleston, SC team that builds AI agents that do real work, from idea to launch.
 
-This repo is a Claude Code plugin marketplace. It currently has one plugin.
+This repo is a Claude Code plugin marketplace with two plugins.
 
 ## iStep Idea Lab (`istep-idea-lab`)
 
@@ -16,6 +16,18 @@ Three skills that take you from "I have an idea" to "people are paying for it". 
 
 Claude picks the right skill from what you type. You can also call one directly, e.g. `/istep-idea-lab:idea-to-brief`.
 
+## iStep Tax Planner (`istep-tax-planner`)
+
+Give Claude last year's tax return and answer a few questions about this year. You get a one-page interactive calculator for your 2026 federal + state refund, with sliders for 401(k), HSA, IRA, business spending, Roth conversion, selling investments, charity and pay changes, plus what it would take to drop a tax bracket (and what that would really cost you). It re-creates last year's return first and shows how closely it matches, so you know the math is right.
+
+```
+/plugin install istep-tax-planner@istep
+```
+
+Try: "Here's my 2025 return. How much will I get back for 2026?"
+
+An estimate to plan with, not tax advice. The calculator page makes no network calls.
+
 ## Install
 
 In Claude Code:
@@ -23,6 +35,7 @@ In Claude Code:
 ```
 /plugin marketplace add iStep-AI/claude-plugins
 /plugin install istep-idea-lab@istep
+/plugin install istep-tax-planner@istep
 ```
 
 Or from a terminal:
@@ -30,6 +43,7 @@ Or from a terminal:
 ```bash
 claude plugin marketplace add iStep-AI/claude-plugins
 claude plugin install istep-idea-lab@istep
+claude plugin install istep-tax-planner@istep
 ```
 
 ## Try it
@@ -41,7 +55,7 @@ claude plugin install istep-idea-lab@istep
 
 ## Privacy
 
-The skills run inside your own Claude session. They never ask for personal data, don't call any outside service, and don't send anything anywhere. You own your setup.
+The skills run inside your own Claude session. The Idea Lab skills never ask for personal data. The Tax Planner reads the tax return you choose to share, inside your own session, and never asks for Social Security or account numbers. None of them call any outside service or send anything anywhere. You own your setup.
 
 ## License
 
