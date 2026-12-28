@@ -15,7 +15,8 @@
       "name": "spend-watchdog",
       "source": {
         "source": "github",
-        "repo": "iStep-AI/spend-watchdog"
+        "repo": "iStep-AI/spend-watchdog",
+        "sha": "d2419e723ff0c43cee36e3d29cb865d6757e8cbc"
       },
       "description": "Find where your AI agent wastes money. Reads Claude Code, Codex or generic session logs and reports tokens and estimated cost by model and day, plus loops, retried errors, cache misses, big-model-for-small-job turns and runaway sessions, each with what to change."
     },
@@ -23,7 +24,8 @@
       "name": "secret-guard",
       "source": {
         "source": "github",
-        "repo": "iStep-AI/secret-guard"
+        "repo": "iStep-AI/secret-guard",
+        "sha": "e754f67a7bbd4c621d1e1894c45327980118d056"
       },
       "description": "Keeps API keys, tokens and passwords out of your AI agent's memory files, notes and logs. Finds them, moves each into your OS secret store (Keychain, libsecret, 1Password) and leaves a pointer."
     },
@@ -31,7 +33,8 @@
       "name": "prove-it",
       "source": {
         "source": "github",
-        "repo": "iStep-AI/prove-it"
+        "repo": "iStep-AI/prove-it",
+        "sha": "4d5f8ed1b519c86f12b987dd1ab6bf82507300bd"
       },
       "description": "Stop your coding agent from saying \"done\" until it shows proof: real test results, the live page on iPhone, iPad, Android and desktop with screenshots, console and link checks, and a PROOF.md that marks every claim VERIFIED, NOT VERIFIED or FAILED."
     },
@@ -39,7 +42,8 @@
       "name": "pcb-art",
       "source": {
         "source": "github",
-        "repo": "iStep-AI/pcb-art"
+        "repo": "iStep-AI/pcb-art",
+        "sha": "bf4e2460b3ab24f48f05e456d714cc874268ddd7"
       },
       "description": "Turn any logo or image into a real, orderable circuit-board artwork: gold ENIG art, colored solder mask, silkscreen, decorative traces. Fab-ready Gerbers, front/back previews rendered from the files, exact JLCPCB/PCBWay order settings and a built-in design-rule check. Art, not a working circuit."
     },
@@ -47,7 +51,8 @@
       "name": "crew-manager",
       "source": {
         "source": "github",
-        "repo": "iStep-AI/crew-manager"
+        "repo": "iStep-AI/crew-manager",
+        "sha": "c5638b21521aa41c5c0bb12a407bc1a7f79164b1"
       },
       "description": "Run several AI agents like a small company: a task ledger plus the management rules that stop loops, duplicate work, unproven \"done\" claims and review pile-ups, and a linter for worker briefs."
     }
