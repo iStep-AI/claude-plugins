@@ -99,4 +99,4 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-**Built by [iStep](https://istep.dev)**, founded by Jeff Calabro in Charleston, SC. Want us to build your idea? [Book a free call](https://istep.dev/book?ref=claude-idea-lab).
+Made by iStep (https://istep.dev). Free, MIT.
