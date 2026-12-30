@@ -16,7 +16,7 @@
       "source": {
         "source": "github",
         "repo": "iStep-AI/spend-watchdog",
-        "sha": "d2419e723ff0c43cee36e3d29cb865d6757e8cbc"
+        "sha": "8fd2a298ad3c871102aeebc94e6612c07d661307"
       },
       "description": "Find where your AI agent wastes money. Reads Claude Code, Codex or generic session logs and reports tokens and estimated cost by model and day, plus loops, retried errors, cache misses, big-model-for-small-job turns and runaway sessions, each with what to change."
     },
@@ -25,7 +25,7 @@
       "source": {
         "source": "github",
         "repo": "iStep-AI/secret-guard",
-        "sha": "e754f67a7bbd4c621d1e1894c45327980118d056"
+        "sha": "85a796a88092f81472c9f28edb331b168a6562a0"
       },
       "description": "Keeps API keys, tokens and passwords out of your AI agent's memory files, notes and logs. Finds them, moves each into your OS secret store (Keychain, libsecret, 1Password) and leaves a pointer."
     },
@@ -34,7 +34,7 @@
       "source": {
         "source": "github",
         "repo": "iStep-AI/prove-it",
-        "sha": "4d5f8ed1b519c86f12b987dd1ab6bf82507300bd"
+        "sha": "5b23533cacfe7adc727546bf48c562a174da79fd"
       },
       "description": "Stop your coding agent from saying \"done\" until it shows proof: real test results, the live page on iPhone, iPad, Android and desktop with screenshots, console and link checks, and a PROOF.md that marks every claim VERIFIED, NOT VERIFIED or FAILED."
     },
